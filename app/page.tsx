@@ -1,15 +1,12 @@
 export default function Home() {
   return (
-    <main className="site-shell" aria-label="Abstract crystal glass background">
+    <main className="site-shell" aria-label="Cinematic pearl white glass atmosphere">
       <div className="ambient ambient-one" />
       <div className="ambient ambient-two" />
-      <div className="glass-scene" aria-hidden="true">
-        <div className="glass-sheet glass-sheet-back" />
-        <div className="glass-sheet glass-sheet-mid" />
-        <div className="glass-sheet glass-sheet-front" />
-        <div className="glass-shard glass-shard-left" />
-        <div className="glass-shard glass-shard-right" />
-      </div>
+      <div className="center-bloom" aria-hidden="true" />
+      <div className="light-horizon" aria-hidden="true" />
+      <div className="floor-reflection" aria-hidden="true" />
+      <div className="glass-frame" aria-hidden="true" />
     </main>
   );
 }
