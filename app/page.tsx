@@ -22,7 +22,7 @@ export default function Home() {
             <a className="nav-link" href="#expertise">Expertise</a>
           </nav>
 
-          <a className="top-contact" href="mailto:hello@khizarhayat.dev">
+          <a className="top-contact" href="#contact">
             Let&apos;s talk <span>↗</span>
           </a>
         </header>
@@ -38,17 +38,17 @@ export default function Home() {
               I turn thoughtful ideas into refined digital products — combining
               clean interfaces, purposeful interactions, and dependable engineering.
             </p>
-            <a className="primary-cta" href="mailto:hello@khizarhayat.dev">
+            <a className="primary-cta" href="#contact">
               LET&apos;S TALK <span>↗</span>
             </a>
           </div>
 
-          <div className="hero-right" id="expertise">
+          <div className="hero-right" id="contact">
             <p>
               From the first sketch to the final interaction, I build web
               experiences that feel intuitive, look considered, and work beautifully.
             </p>
-            <div className="skill-tags" aria-label="Areas of expertise">
+            <div className="skill-tags" id="expertise" aria-label="Areas of expertise">
               <span>WEB DEVELOPMENT</span>
               <span>REACT &amp; NEXT.JS</span>
               <span>UI ENGINEERING</span>
