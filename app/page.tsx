@@ -64,7 +64,8 @@ export default function Home() {
   }, [go]);
 
   const scene = (i: number, children: ReactNode) => (
-    <section className={now === i ? "on" : ""} inert={now !== i} aria-label={scenes[i]}>{children}</section>
+    <section className={now === i ? "on" : i === now + 1 ? "next" : i < now ? "past" : "far"} style={{ "--o": i - Math.max(now, 0), zIndex: 10 - i } as CSSProperties}
+      inert={now !== i} aria-label={scenes[i]}>{children}</section>
   );
 
   return (
