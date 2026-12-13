@@ -58,10 +58,10 @@ export default function Home() {
             <div className="art-ring ring-back" />
             <div className="art-ring ring-mid" />
             <div className="art-ring ring-front" />
-            <div className="glass-orb">
-              <div className="orb-inner" />
-              <div className="orb-highlight" />
-              <div className="orb-refraction" />
+            <div className="glass-core">
+              <div className="core-inner" />
+              <div className="core-highlight" />
+              <div className="core-refraction" />
             </div>
             <div className="glass-ribbon ribbon-a" />
             <div className="glass-ribbon ribbon-b" />
