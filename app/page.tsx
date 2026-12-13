@@ -1,6 +1,6 @@
 "use client";
 
-import { ArrowDownRight, ArrowUpRight, Github, Linkedin, Menu, MoveUpRight } from "lucide-react";
+import { ArrowDownRight, ArrowUpRight, Braces, Code2, Cpu, Database, Github, Linkedin, Menu, MoveUpRight } from "lucide-react";
 import { useState } from "react";
 
 const skills = ["Product-minded development", "Frontend engineering", "Full-stack applications"];
@@ -41,7 +41,7 @@ export default function Home() {
 
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <div className="eyebrow"><span>INDEPENDENT DIGITAL CRAFT</span><i /></div>
+            <div className="eyebrow"><span>SOFTWARE ENGINEERING / DIGITAL CRAFT</span><i /></div>
             <h1 id="hero-title">I build things<br />that feel <em>different.</em></h1>
             <p className="hero-intro">
               Thoughtful design. Considered engineering. Digital experiences
@@ -54,7 +54,7 @@ export default function Home() {
           </div>
 
           <div className="artwork" aria-label="Abstract animated three dimensional glass sculpture">
-            <div className="art-glow" />
+            <div className="tech-grid" aria-hidden="true" />\n            <div className="art-glow" />\n            <div className="tech-readout readout-top"><span>CORE / 001</span><b>ONLINE</b></div>\n            <div className="tech-readout readout-side"><span>STACK</span><strong>REACT · NEXT.JS</strong><strong>NODE · DATABASE</strong></div>
             <div className="art-ring ring-back" />
             <div className="art-ring ring-mid" />
             <div className="art-ring ring-front" />
@@ -65,7 +65,7 @@ export default function Home() {
             </div>
             <div className="glass-ribbon ribbon-a" />
             <div className="glass-ribbon ribbon-b" />
-            <div className="glass-ribbon ribbon-c" />
+            <div className="glass-ribbon ribbon-c" />\n            <div className="tech-node node-one"><Code2 size={15} /><span>FRONTEND</span></div>\n            <div className="tech-node node-two"><Database size={15} /><span>BACKEND</span></div>\n            <div className="tech-node node-three"><Cpu size={15} /><span>LOGIC</span></div>\n            <div className="tech-node node-four"><Braces size={15} /><span>CODE</span></div>
             <div className="art-floor" />
             <div className="art-caption"><span>FIG. 001</span><span>FORM / LIGHT / MATTER</span></div>
             <span className="floating-index">01</span>
@@ -75,8 +75,8 @@ export default function Home() {
         </section>
 
         <div className="bottom-line">
-          <span>DESIGN-LED DEVELOPMENT</span>
-          <span className="bottom-center">DIGITAL, WITH INTENTION.</span>
+          <span>DESIGN × ENGINEERING</span>
+          <span className="bottom-center">BUILT WITH PRECISION / v1.0</span>
           <a href="#about">SCROLL TO DISCOVER <ArrowDownRight size={13} /></a>
         </div>
       </div>
@@ -87,7 +87,7 @@ export default function Home() {
           <h2>Not just websites.<br /><span>Experiences with a point of view.</span></h2>
           <div className="about-copy">
             <p>I’m Khizar — a software developer focused on building polished, purposeful digital products. I care about the details people notice, and the engineering they don’t.</p>
-            <div className="skill-list">{skills.map((skill) => <span key={skill}>{skill}<ArrowUpRight size={13} /></span>)}</div>
+            <div className="skill-list">{skills.map((skill) => <span key={skill}>{skill}<ArrowUpRight size={13} /></span>)}</div>\n            <div className="tech-stack"><span>TECHNOLOGIES</span><div><b>REACT</b><b>NEXT.JS</b><b>TYPESCRIPT</b><b>NODE.JS</b><b>REST APIs</b><b>POSTGRESQL</b></div></div>
           </div>
         </div>
       </section>
