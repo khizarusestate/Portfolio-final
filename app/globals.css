@@ -18,7 +18,7 @@ body {
   min-height: 100svh;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 50% 43%, rgba(255, 247, 232, .58) 0%, rgba(255, 255, 255, .18) 27%, transparent 58%),
+    radial-gradient(ellipse at 50% 43%, rgba(255, 250, 240, .22) 0%, rgba(255, 255, 255, .12) 30%, transparent 62%),
     radial-gradient(ellipse at 12% 12%, rgba(255, 255, 255, .96), transparent 48%),
     radial-gradient(ellipse at 90% 88%, rgba(214, 220, 220, .42), transparent 48%),
     linear-gradient(135deg, #f8f8f6 0%, #eeefed 48%, #f7f8f6 100%);
@@ -37,28 +37,6 @@ body {
     inset 0 -1px 1px rgba(255,255,255,.55);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-}
-.site-shell::after {
-  content: "";
-  position: absolute;
-  z-index: 1;
-  width: clamp(205px, 22vw, 340px);
-  height: clamp(255px, 29vw, 390px);
-  left: 50%;
-  top: 46.5%;
-  transform: translate(-50%, -50%);
-  border-radius: 48% 52% 49% 51% / 43% 45% 55% 57%;
-  background:
-    radial-gradient(ellipse at 47% 43%, rgba(255,255,255,.98) 0%, rgba(255,251,242,.96) 22%, rgba(255,224,182,.78) 48%, rgba(255,245,226,.58) 66%, rgba(255,255,255,.22) 82%, transparent 100%),
-    radial-gradient(ellipse at 28% 24%, rgba(255,255,255,.95), transparent 44%);
-  border: 1px solid rgba(255,255,255,.82);
-  box-shadow:
-    0 0 55px rgba(255, 233, 201, .34),
-    0 24px 75px rgba(193, 161, 117, .12),
-    inset 10px 12px 30px rgba(255,255,255,.88),
-    inset -12px -16px 30px rgba(225,190,145,.16);
-  filter: blur(.25px);
-  animation: orb-breathe 8s ease-in-out infinite;
 }
 .ambient {
   position: absolute;
@@ -84,33 +62,13 @@ body {
   background: radial-gradient(circle, rgba(255,255,255,.18), transparent 68%);
   filter: blur(24px);
 }
-@keyframes orb-breathe {
-  0%, 100% {
-    transform: translate(-50%, -50%) scale(1);
-    filter: brightness(1);
-  }
-  50% {
-    transform: translate(-50%, -51.5%) scale(1.025);
-    filter: brightness(1.035);
-  }
-}
 @media (max-width: 650px) {
   .site-shell::before {
     inset: 9% 4% 12%;
     border-radius: 22px;
   }
-  .site-shell::after {
-    width: clamp(190px, 57vw, 260px);
-    height: clamp(235px, 70vw, 320px);
-    top: 47%;
-  }
   .ambient-one {
     width: 88vw;
     top: 66%;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .site-shell::after {
-    animation: none;
   }
 }
